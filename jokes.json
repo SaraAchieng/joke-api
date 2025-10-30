@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "text": "Why do programmers prefer dark mode? Because light attracts bugs."
+  },
+  {
+    "id": 2,
+    "text": "How many programmers does it take to change a light bulb? None. It’s a hardware problem."
+  },
+  {
+    "id": 3,
+    "text": "A SQL query walks into a bar, approaches two tables, and asks: 'May I join you?'"
+  },
+  {
+    "id": 4,
+    "text": "What do you call a group of 8 hobbits? A hobbyte."
+  },
+  {
+    "id": 5,
+    "text": "Why did the developer go broke? Because they used up all their cache."
+  },
+  {
+    "id": 6,
+    "text": "I told my computer I needed a break, and it said 'You seem stressed. Would you like to run diagnostics?'"
+  },
+  {
+    "id": 7,
+    "text": "Why do Java developers wear glasses? Because they don't see sharp."
+  },
+  {
+    "id": 8,
+    "text": "There are 10 kinds of people in the world: those who understand binary and those who don't."
+  },
+  {
+    "id": 9,
+    "text": "Knock, knock. Who’s there? Recursion. Recursion who? Knock, knock."
+  },
+  {
+    "id": 10,
+    "text": "What’s a programmer’s favorite hangout place? The Foo Bar."
+  },
+  {
+    "id": 11,
+    "text": "Why did the Go developer quit his job? He didn’t get a raise (goroutines)."
+  }
+]
